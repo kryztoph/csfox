@@ -1,524 +1,102 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CSFox Market Desk | Daily Market Updates & Automation Work</title>
-    <meta name="description"
-        content="CSFox.com is Christopher Fox's daily market update desk, featuring sector rotation, COT market intelligence, finance tools, automation projects, and AI engineering work.">
-    <meta name="keywords" content="daily market updates, sector rotation, COT market intelligence, financial dashboards, automation, AI solutions, software consulting, Python, Java, Spring Boot">
+    <meta name="description" content="Market research from Christopher Fox, including sector rotation, COT positioning, equity screens, and finance tools.">
+    <title>Market Desk | CSFox.com</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="home-liquid.css">
-    <!-- Font Awesome for Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
-
 <body class="liquid-home">
-
-    <canvas id="liquid-canvas" aria-hidden="true"></canvas>
-    <div class="liquid-noise" aria-hidden="true"></div>
-
-    <header class="home-header" data-glass>
+    <a class="skip-link" href="#top">Skip to content</a>
+    <header class="site-header">
         <div class="container">
             <nav aria-label="Primary">
-                <a href="#top" class="logo" aria-label="CSFox home">
-                    <img src="assets/logo.png" alt="" class="logo-image" width="330" height="330">
-                    <span class="logo-text"><span class="gradient-text">CSFox</span>.com</span>
+                <a href="index.html#top" class="logo" aria-label="CSFox home">
+                    <img src="assets/logo.png" alt="" class="logo-image" width="1024" height="535">
+                    <span class="logo-text">CSFox<span>.com</span></span>
                 </a>
                 <ul class="nav-links">
-                    <li><a href="#market-desk">Market Desk</a></li>
-                    <li><a href="reports/sectors/latest-brief.html">Daily Updates</a></li>
+                    <li><a href="index.html#market-desk" aria-current="page">Market Desk</a></li>
                     <li><a href="financial-services.html">Finance Tools</a></li>
-                    <li><a href="#services">Other Work</a></li>
-                    <li><a href="#ai-engineering">AI Engineering</a></li>
-                    <li><a href="#portfolio">Portfolio</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#contact" class="btn btn-primary">Get in Touch</a></li>
+                    <li><a href="ai-automation.html">AI &amp; Automation</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
                 </ul>
             </nav>
         </div>
     </header>
-
-    <main id="top">
-        <!-- Hero Section -->
-        <section class="hero">
-            <div class="container hero-content">
-                <span class="hero-subtitle">CSFox Market Desk</span>
-                <h1>Daily Market Updates, <br><span class="gradient-text">Signals,<br class="mobile-break"> and Tools</span></h1>
-                <p>CSFox.com is now my daily starting point for market awareness: sector rotation, COT positioning, research links, and the financial automation work behind the dashboards.</p>
-                <div class="button-row hero-actions">
-                    <a href="reports/sectors/latest-brief.html" class="btn btn-primary">Open Latest Brief</a>
-                    <a href="financial-services.html" class="btn btn-outline">Explore Finance Tools</a>
+    <main id="top" tabindex="-1">
+        <section class="market-hero" aria-labelledby="market-title">
+            <div class="container market-hero-grid">
+                <div class="market-hero-content">
+                    <p class="hero-subtitle">Market Desk</p>
+                    <h1 id="market-title">The markets,<br><span class="gradient-text">in focus.</span></h1>
+                    <p class="market-hero-description">Trading research from Christopher Fox. Follow sector rotation, futures positioning, and equity screens from one desk.</p>
+                    <a href="reports/sectors/latest-brief.html" class="btn btn-primary market-primary">
+                        Read the latest sector brief <span aria-hidden="true">↗</span>
+                    </a>
                 </div>
-            </div>
-            <div class="market-orb-wrap" role="img" aria-label="Interactive market intelligence visualization">
-                <div class="market-orb" data-glass data-tilt>
-                    <i class="fa-solid fa-wave-square" aria-hidden="true"></i>
-                    <strong>Markets<br>in motion.</strong>
-                    <span>Move through the signal</span>
+                <div class="market-visual" aria-hidden="true">
+                    <canvas id="liquid-canvas" hidden></canvas>
+                    <div class="market-orb"></div>
                 </div>
             </div>
         </section>
 
-        <section id="market-desk" class="section-padding market-desk-section">
+        <section id="market-desk" class="desk-resources" aria-labelledby="desk-resources-title">
             <div class="container">
-                <div class="updates-header">
-                    <div>
-                        <span class="specialty-badge">Daily goto</span>
-                        <h2>Market Update <span class="gradient-text">Desk</span></h2>
-                    </div>
-                    <a href="financial-services.html#daily-updates" class="btn btn-outline">View All Market Links</a>
-                </div>
-                <p class="section-intro updates-intro">The most important market resources are promoted here first. Consulting, automation, AI engineering, and older portfolio work remain available below as secondary sections.</p>
-
-                <div class="update-grid market-desk-grid">
-                    <a href="reports/sectors/latest-brief.html" class="update-card update-card-featured">
-                        <i class="fa-solid fa-chart-line card-icon"></i>
-                        <span class="update-label">Primary daily page</span>
-                        <h3>Latest Sector Brief</h3>
-                        <p>Start here for the newest HTML brief with leaders, laggards, scores, and direct access to the tracker.</p>
+                <h2 id="desk-resources-title">Trading reports &amp; tools</h2>
+                <div class="desk-grid">
+                    <a href="reports/sectors/sector_rotation_tracker.html" class="desk-card">
+                        <span class="desk-type">Sectors</span>
+                        <h3>Rotation tracker</h3>
+                        <p>Relative strength and sector momentum.</p>
+                        <span class="desk-arrow" aria-hidden="true">↗</span>
                     </a>
-                    <a href="reports/sectors/sector_rotation_tracker.html" class="update-card">
-                        <i class="fa-solid fa-chart-area card-icon"></i>
-                        <span class="update-label">Interactive report</span>
-                        <h3>Sector Rotation Tracker</h3>
-                        <p>Open the current static dashboard for momentum, relative strength, and rotation scores.</p>
+                    <a href="https://kryztoph.github.io/csfox-reports/cotpy/charts/dashboard.html" class="desk-card">
+                        <span class="desk-type">Futures</span>
+                        <h3>COT dashboard</h3>
+                        <p>Commitments of Traders positioning.</p>
+                        <span class="desk-arrow" aria-hidden="true">↗</span>
                     </a>
-                    <a href="https://kryztoph.github.io/csfox-reports/cotpy/charts/dashboard.html" class="update-card">
-                        <i class="fa-solid fa-file-contract card-icon"></i>
-                        <span class="update-label">Futures positioning</span>
-                        <h3>COT Market Intelligence</h3>
-                        <p>Review CFTC Commitments of Traders dashboards and commodity positioning reports.</p>
+                    <a href="https://kryztoph.github.io/csfox-reports/robinhood/" class="desk-card">
+                        <span class="desk-type">Equities</span>
+                        <h3>Robinhood scanners</h3>
+                        <p>Momentum, unusual activity, and reversion.</p>
+                        <span class="desk-arrow" aria-hidden="true">↗</span>
                     </a>
-                    <a href="https://kryztoph.github.io/csfox-reports/robinhood/" class="update-card">
-                        <i class="fa-solid fa-bolt card-icon"></i>
-                        <span class="update-label">Live equity screening</span>
-                        <h3>Robinhood Scanner Reports</h3>
-                        <p>Open hourly HTML reports for unusual options activity, momentum breakouts, and oversold reversion candidates.</p>
-                    </a>
-                    <a href="financial-services.html" class="update-card">
-                        <i class="fa-solid fa-screwdriver-wrench card-icon"></i>
-                        <span class="update-label">Secondary hub</span>
-                        <h3>Finance Tooling</h3>
-                        <p>Portfolio tools, options analytics, market data pipelines, and research workflows supporting the daily desk.</p>
+                    <a href="financial-services.html" class="desk-card">
+                        <span class="desk-type">Research</span>
+                        <h3>Finance tools</h3>
+                        <p>Options analytics and portfolio projects.</p>
+                        <span class="desk-arrow" aria-hidden="true">↗</span>
                     </a>
                 </div>
             </div>
         </section>
 
-        <!-- Services Section -->
-        <section id="services" class="section-padding">
+        <section id="about" class="section-padding about-market">
             <div class="container">
-                <h2>Secondary <span class="gradient-text">Services</span></h2>
-                <p class="section-intro">
-                    Automation, custom development, and AI consulting stay available, but the site now leads with daily market intelligence.
-                </p>
-
-                <div class="services-grid">
-                    <div class="card">
-                        <i class="fa-solid fa-robot card-icon"></i>
-                        <h3>Business Automation</h3>
-                        <p>Streamline repetitive tasks and workflows with custom automated solutions, saving time and
-                            reducing errors.</p>
-                    </div>
-                    <div class="card">
-                        <i class="fa-solid fa-code card-icon"></i>
-                        <h3>Custom Development</h3>
-                        <p>Tailor-made software solutions designed to fit your unique business requirements and scale
-                            with your growth.</p>
-                    </div>
-                    <div class="card">
-                        <i class="fa-solid fa-cloud card-icon"></i>
-                        <h3>Cloud Integration</h3>
-                        <p>Seamlessly migrate and integrate your systems with modern cloud infrastructure for maximum
-                            accessibility and security.</p>
-                    </div>
-                    <div class="card">
-                        <i class="fa-solid fa-chart-line card-icon"></i>
-                        <h3>Data Analytics</h3>
-                        <p>Turn your data into actionable insights with advanced analytics and visualization tools.</p>
-                    </div>
-                    <div class="card">
-                        <i class="fa-solid fa-coins card-icon"></i>
-                        <h3>Financial Services Automation</h3>
-                        <p>Market data pipelines, portfolio dashboards, options analysis, and research workflows for faster investment decision support.</p>
-                        <a href="financial-services.html" class="portfolio-link">
-                            Explore Capabilities <span class="fa-solid fa-arrow-right"></span>
-                        </a>
-                    </div>
-                </div>
+                <h2>About <span class="gradient-text">Christopher Fox</span></h2>
+                <p>I use this desk to follow markets and share the research tools I build. My software work spans market data, automation, and custom development.</p>
+                <ul class="about-links">
+                    <li id="services"><a href="ai-automation.html#services">Consulting services</a></li>
+                    <li id="ai-engineering"><a href="ai-automation.html#ai-engineering">AI engineering</a></li>
+                    <li id="portfolio"><a href="ai-automation.html#portfolio">Project portfolio</a></li>
+                    <li><a href="https://www.linkedin.com/in/csfox">LinkedIn</a></li>
+                    <li><a href="https://github.com/kryztoph">GitHub</a></li>
+                </ul>
             </div>
         </section>
 
-        <!-- AI & Automation Engineering Section -->
-        <section id="ai-engineering" class="section-padding ai-section">
-            <div class="container">
-                <div class="section-center-spaced">
-                    <span class="specialty-badge">
-                        🤖 Specialty Services
-                    </span>
-                    <h2>AI & Automation <span class="gradient-text">Engineering</span></h2>
-                    <p class="section-subtitle">
-                        Cutting-edge AI and automation solutions leveraging LLMs, machine learning, and intelligent process orchestration.
-                    </p>
-                </div>
-
-                <div class="services-grid services-grid-spaced">
-                    <div class="card">
-                        <i class="fa-solid fa-robot card-icon"></i>
-                        <h3>AI Agent Development</h3>
-                        <p>Custom LLM-powered automation agents using GPT, Claude, and other AI models to handle complex workflows, customer interactions, and decision-making tasks.</p>
-                    </div>
-                    <div class="card">
-                        <i class="fa-solid fa-brain card-icon"></i>
-                        <h3>Natural Language Processing</h3>
-                        <p>Text-to-SQL systems, conversational interfaces, chatbots, sentiment analysis, and document processing using advanced NLP and RAG techniques.</p>
-                    </div>
-                    <div class="card">
-                        <i class="fa-solid fa-chart-line card-icon"></i>
-                        <h3>Predictive Analytics & ML</h3>
-                        <p>Machine learning models for trading signals, forecasting, pattern recognition, and data-driven decision support systems.</p>
-                    </div>
-                    <div class="card">
-                        <i class="fa-solid fa-cogs card-icon"></i>
-                        <h3>Intelligent Process Automation</h3>
-                        <p>End-to-end workflow automation, RPA, API integrations, and intelligent process orchestration to eliminate repetitive tasks.</p>
-                    </div>
-                </div>
-
-                <!-- Tech Stack -->
-                <div class="tech-stack">
-                    <h3 class="tech-stack-title">
-                        Technology <span class="gradient-text">Stack</span>
-                    </h3>
-                    
-                    <div class="tech-stack-group">
-                        <h4 class="tech-stack-heading">
-                            <i class="fa-solid fa-robot"></i> AI & Machine Learning
-                        </h4>
-                        <div class="tech-tag-list">
-                            <span class="tech-tag">OpenAI GPT</span>
-                            <span class="tech-tag">Anthropic Claude</span>
-                            <span class="tech-tag">LangChain</span>
-                            <span class="tech-tag">llama.cpp</span>
-                            <span class="tech-tag">scikit-learn</span>
-                            <span class="tech-tag">TensorFlow</span>
-                        </div>
-                    </div>
-
-                    <div class="tech-stack-group">
-                        <h4 class="tech-stack-heading">
-                            <i class="fa-solid fa-code"></i> Development
-                        </h4>
-                        <div class="tech-tag-list">
-                            <span class="tech-tag">🐍 Python</span>
-                            <span class="tech-tag">☕ Java</span>
-                            <span class="tech-tag">Spring Boot</span>
-                            <span class="tech-tag">Flask</span>
-                            <span class="tech-tag">FastAPI</span>
-                            <span class="tech-tag">REST APIs</span>
-                        </div>
-                    </div>
-
-                    <div class="tech-stack-group">
-                        <h4 class="tech-stack-heading">
-                            <i class="fa-solid fa-database"></i> Data & Infrastructure
-                        </h4>
-                        <div class="tech-tag-list">
-                            <span class="tech-tag">PostgreSQL</span>
-                            <span class="tech-tag">Redis</span>
-                            <span class="tech-tag">🐳 Docker</span>
-                            <span class="tech-tag">Kubernetes</span>
-                            <span class="tech-tag">Git</span>
-                            <span class="tech-tag">CI/CD</span>
-                        </div>
-                    </div>
-
-                    <div>
-                        <h4 class="tech-stack-heading">
-                            <i class="fa-solid fa-puzzle-piece"></i> Integration & Automation
-                        </h4>
-                        <div class="tech-tag-list">
-                            <span class="tech-tag">IBM MQ</span>
-                            <span class="tech-tag">Message Queues</span>
-                            <span class="tech-tag">Webhooks</span>
-                            <span class="tech-tag">Web3.js</span>
-                            <span class="tech-tag">Ethereum</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="section-cta">
-                    <a href="https://github.com/kryztoph" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-                        <i class="fa-brands fa-github"></i> View My Work on GitHub
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <!-- Portfolio / Links Section -->
-        <section id="portfolio" class="section-padding portfolio-section">
-            <div class="container">
-                <h2>Secondary <span class="gradient-text">Projects</span></h2>
-                <p class="section-intro">
-                    Other work remains preserved here as supporting context behind the market desk and automation practice.
-                </p>
-
-                <div class="portfolio-grid">
-
-                    <!-- ===== Web & Content ===== -->
-
-                    <div class="portfolio-item">
-                        <div class="portfolio-content">
-                            <h3>Meals by Missy</h3>
-                            <p>A culinary blog featuring recipes and cooking tips. Showcasing content management and
-                                engaging UI.</p>
-                            <a href="https://mealsbymissy.wordpress.com/" target="_blank" rel="noopener noreferrer" class="portfolio-link">
-                                Visit Website <span class="fa-solid fa-arrow-right"></span>
-                            </a>
-                        </div>
-                    </div>
-
-                    <div class="portfolio-item">
-                        <div class="portfolio-content">
-                            <h3>Technical Insights</h3>
-                            <p>A collection of technical notes, queries, and development resources for the community.</p>
-                            <a href="https://csfoxcom.blogspot.com/" target="_blank" rel="noopener noreferrer" class="portfolio-link">
-                                Read Blog <span class="fa-solid fa-arrow-right"></span>
-                            </a>
-                        </div>
-                    </div>
-
-                    <div class="portfolio-item">
-                        <div class="portfolio-content">
-                            <h3>🛒 SellShiz — Classified Listings Manager</h3>
-                            <p>A local web app for scanning item folders, importing images and descriptions, and preparing classified listings for review and manual posting. Built with FastAPI and Jinja2.</p>
-                            <span class="portfolio-link portfolio-meta">
-                                Python • FastAPI • Jinja2 • SQLite <span class="fa-solid fa-tag"></span>
-                            </span>
-                        </div>
-                    </div>
-
-                    <!-- ===== Enterprise / Spring Boot ===== -->
-
-                    <div class="portfolio-item">
-                        <div class="portfolio-content">
-                            <h3>🏥 Health Exchange Platform</h3>
-                            <p>A comprehensive Health Insurance Exchange platform built with Spring Boot and Java 21, designed to handle plan management, eligibility determination, enrollment processing, and billing operations.</p>
-                            <span class="portfolio-link portfolio-meta">
-                                Java • Spring Boot • PostgreSQL • Docker <span class="fa-solid fa-hospital"></span>
-                            </span>
-                        </div>
-                    </div>
-
-                    <div class="portfolio-item">
-                        <div class="portfolio-content">
-                            <h3>📊 CFTC Commitments of Traders System</h3>
-                            <p>Modern Spring Boot application for downloading, processing, and analyzing CFTC Commitments of Traders data for financial market insights.</p>
-                            <span class="portfolio-link portfolio-meta">
-                                Java • Spring Boot • H2/PostgreSQL <span class="fa-solid fa-database"></span>
-                            </span>
-                        </div>
-                    </div>
-
-                    <div class="portfolio-item">
-                        <div class="portfolio-content">
-                            <h3>📨 MQ Reader with Idempotency</h3>
-                            <p>A Spring Boot application for reading IBM MQ messages with built-in idempotent message handling to prevent duplicate processing.</p>
-                            <span class="portfolio-link portfolio-meta">
-                                Java • Spring Boot • IBM MQ <span class="fa-solid fa-message"></span>
-                            </span>
-                        </div>
-                    </div>
-
-                    <div class="portfolio-item">
-                        <div class="portfolio-content">
-                            <h3>⚡ Ethereum Smart Contracts with Spring Boot</h3>
-                            <p>A beginner-friendly Spring Boot application demonstrating how to deploy and interact with Ethereum smart contracts using Java and Web3j.</p>
-                            <span class="portfolio-link portfolio-meta">
-                                Java • Ethereum • Web3j <span class="fa-brands fa-ethereum"></span>
-                            </span>
-                        </div>
-                    </div>
-
-                    <!-- ===== AI & Data / Trading ===== -->
-
-                    <div class="portfolio-item">
-                        <div class="portfolio-content">
-                            <h3>☕ Trading Signal Agent</h3>
-                            <p>AI-powered trading signal generation system that scans financial data to identify trading opportunities using technical analysis, sentiment analysis, and machine learning.</p>
-                            <span class="portfolio-link portfolio-meta">
-                                Java • Spring Boot • Docker <span class="fa-solid fa-chart-line"></span>
-                            </span>
-                        </div>
-                    </div>
-
-                    <div class="portfolio-item">
-                        <div class="portfolio-content">
-                            <h3>📈 Momentum Stock Screener</h3>
-                            <p>A Streamlit-based web application that screens stocks from PostgreSQL for momentum-based buy/sell opportunities using moving averages, RSI, rate of change, and volume analysis.</p>
-                            <span class="portfolio-link portfolio-meta">
-                                Python • Streamlit • PostgreSQL • Plotly <span class="fa-solid fa-magnifying-glass-chart"></span>
-                            </span>
-                        </div>
-                    </div>
-
-                    <div class="portfolio-item">
-                        <div class="portfolio-content">
-                            <h3>📉 Options Analyzer CLI</h3>
-                            <p>A command-line and web tool that analyzes stock options to find the best risk/reward opportunities for buying calls and puts, with filters for volume, open interest, and probability of profit.</p>
-                            <span class="portfolio-link portfolio-meta">
-                                Python • yfinance • Rich <span class="fa-solid fa-sliders"></span>
-                            </span>
-                        </div>
-                    </div>
-
-                    <div class="portfolio-item">
-                        <div class="portfolio-content">
-                            <h3>🔬 Trading Research CLI</h3>
-                            <p>Gathers analyst ratings, price targets, and research analysis from Yahoo Finance with optional AI-powered summarization via Gemini, OpenAI, or Anthropic. Supports terminal, Markdown, and JSON output.</p>
-                            <span class="portfolio-link portfolio-meta">
-                                Python • yfinance • AI Summarization <span class="fa-solid fa-microscope"></span>
-                            </span>
-                        </div>
-                    </div>
-
-                    <div class="portfolio-item">
-                        <div class="portfolio-content">
-                            <h3>🐍 CGI Chat - Conversational Database Interface</h3>
-                            <p>A powerful CLI tool that combines natural language to SQL generation, conversational memory, and RAG using PostgreSQL, llama.cpp, and Python.</p>
-                            <a href="https://github.com/kryztoph/conversational-database-interface" target="_blank" rel="noopener noreferrer" class="portfolio-link">
-                                View on GitHub <span class="fa-solid fa-arrow-right"></span>
-                            </a>
-                        </div>
-                    </div>
-
-                    <div class="portfolio-item">
-                        <div class="portfolio-content">
-                            <h3>🐳 Streamlit + PostgreSQL Docker Template</h3>
-                            <p>A production-ready template for building Streamlit applications with PostgreSQL database, fully containerized with Docker.</p>
-                            <a href="https://github.com/kryztoph/ai-template" target="_blank" rel="noopener noreferrer" class="portfolio-link">
-                                View on GitHub <span class="fa-solid fa-arrow-right"></span>
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- ===== Automation & Tools ===== -->
-
-                    <div class="portfolio-item">
-                        <div class="portfolio-content">
-                            <h3>🐍 Project Dashboard</h3>
-                            <p>A Flask-based web dashboard for managing and monitoring projects. Automatically detects project technologies, tracks Git status, monitors running services, and provides quick actions.</p>
-                            <span class="portfolio-link portfolio-meta">
-                                Python • Flask • Bootstrap <span class="fa-solid fa-code"></span>
-                            </span>
-                        </div>
-                    </div>
-
-                    <div class="portfolio-item">
-                        <div class="portfolio-content">
-                            <h3>📡 NASDAQ EOD Data Downloader</h3>
-                            <p>Automated Python script that authenticates with eoddata.com, scrapes available dates, and downloads NASDAQ end-of-day CSV files with skip-existing logic. Runs on a macOS LaunchAgent schedule.</p>
-                            <span class="portfolio-link portfolio-meta">
-                                Python • requests • LaunchAgent <span class="fa-solid fa-download"></span>
-                            </span>
-                        </div>
-                    </div>
-
-                    <div class="portfolio-item">
-                        <div class="portfolio-content">
-                            <h3>💬 Chatty — Voice-Enabled Chatbot</h3>
-                            <p>A desktop chatbot application with text-to-speech powered by ElevenLabs. Supports pluggable LLM backends including Claude, OpenAI, Ollama, or TTS-only mode. Built with CustomTkinter.</p>
-                            <span class="portfolio-link portfolio-meta">
-                                Python • CustomTkinter • ElevenLabs <span class="fa-solid fa-microphone"></span>
-                            </span>
-                        </div>
-                    </div>
-
-                    <div class="portfolio-item">
-                        <div class="portfolio-content">
-                            <h3>🖼️ Amazon Gallery Export</h3>
-                            <p>A local-only Apple Photos export utility that curates a staging album and exports photos and videos to a timestamped folder structure with manifest and summary files.</p>
-                            <span class="portfolio-link portfolio-meta">
-                                Python • AppleScript • macOS <span class="fa-solid fa-images"></span>
-                            </span>
-                        </div>
-                    </div>
-
-                    <div class="portfolio-item">
-                        <div class="portfolio-content">
-                            <h3>📱 Messages Media Album</h3>
-                            <p>Scans Apple Messages attachments, deduplicates by SHA-256 hash, and imports unique photos and videos into an Apple Photos album. Handles permissions and failed import logging.</p>
-                            <a href="https://github.com/kryztoph/msgpicexp" target="_blank" rel="noopener noreferrer" class="portfolio-link">
-                                View on GitHub <span class="fa-solid fa-arrow-right"></span>
-                            </a>
-                        </div>
-                    </div>
-
-                    <div class="portfolio-item">
-                        <div class="portfolio-content">
-                            <h3>🔍 OSINT Identity Scrubbing Toolkit</h3>
-                            <p>A comprehensive OSINT toolkit using Maigret and Sherlock to discover accounts across 3,000+ sites by username. Includes a curated guide to breach checking, Google dorking, and systematic identity scrubbing workflows.</p>
-                            <span class="portfolio-link portfolio-meta">
-                                Python • Maigret • Sherlock • OSINT <span class="fa-solid fa-user-shield"></span>
-                            </span>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-
-        <!-- About Section -->
-        <section id="about" class="section-padding">
-            <div class="container">
-                <div class="about-content">
-                    <h2>About <span class="gradient-text">Christopher Fox</span></h2>
-                    <p class="about-lead">
-                        I am a technology consultant and developer with deep experience in creating dynamic, automated solutions for modern businesses.
-                    </p>
-                    <p class="about-copy">
-                        With expertise across <strong>business automation, AI/ML integration, and custom software development</strong>, I've built systems ranging from enterprise platforms to cutting-edge AI agents. My work spans <strong>Python, Java, Spring Boot, LLM integration, blockchain, and cloud infrastructure</strong>.
-                    </p>
-                    <p class="about-copy-last">
-                        My mission is to help businesses harness the power of technology—whether through intelligent automation, AI solutions, or custom development—to achieve their full potential and drive meaningful transformation.
-                    </p>
-                    
-                    <div class="stats-row">
-                        <div class="stat">
-                        <div class="stat-value">20+</div>
-                        <div class="stat-label">Projects</div>
-                        </div>
-                        <div class="stat">
-                            <div class="stat-value">5+</div>
-                            <div class="stat-label">Tech Stacks</div>
-                        </div>
-                        <div class="stat">
-                            <div class="stat-value">100%</div>
-                            <div class="stat-label">Commitment</div>
-                        </div>
-                    </div>
-
-                    <div class="button-row">
-                        <a href="https://www.linkedin.com/in/csfox" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-                            <i class="fa-brands fa-linkedin"></i> Connect on LinkedIn
-                        </a>
-                        <a href="https://github.com/kryztoph" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
-                            <i class="fa-brands fa-github"></i> View GitHub
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Contact Section -->
         <section id="contact" class="section-padding contact-section">
             <div class="container">
-                <h2>Discuss <span class="gradient-text">Markets or Automation</span></h2>
+                <h2>Get in <span class="gradient-text">touch</span></h2>
                 <p class="contact-intro">Questions about the market desk, financial tooling, or automation work? Send a message.</p>
 
                 <form id="contactForm" class="contact-form" action="https://formspree.io/f/xblbaqdn" method="POST" aria-label="Contact form">
@@ -541,38 +119,18 @@
             </div>
         </section>
     </main>
-
-    <footer>
-        <div class="container">
-            <p>Copyright &copy; 2026 csfox.com. All rights reserved.</p>
-            <div class="footer-links">
-                <a href="#">Privacy Policy</a>
-                <a href="#">Terms of Service</a>
-            </div>
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 csfox.com. All rights reserved.</p>
+            <nav class="footer-links" aria-label="Footer">
+                <a href="index.html#market-desk">Market Desk</a>
+                <a href="financial-services.html">Finance Tools</a>
+                <a href="ai-automation.html">AI &amp; Automation</a>
+                <a href="index.html#contact">Contact</a>
+            </nav>
         </div>
     </footer>
-
-    <aside class="liquid-lab" aria-label="Liquid appearance controls">
-        <button class="liquid-lab-toggle" type="button" aria-expanded="false"
-            aria-controls="liquid-lab-panel" data-glass data-liquid-lab-toggle>
-            <i class="fa-solid fa-sliders" aria-hidden="true"></i>
-            <span>Glass Lab</span>
-        </button>
-        <div class="liquid-lab-panel" id="liquid-lab-panel" data-glass hidden>
-            <strong>Material controls</strong>
-            <label>
-                <span>Clarity <output data-liquid-output="clarity">58</output></span>
-                <input type="range" min="20" max="100" value="58" data-liquid-control="clarity">
-            </label>
-            <label>
-                <span>Motion <output data-liquid-output="motion">64</output></span>
-                <input type="range" min="0" max="100" value="64" data-liquid-control="motion">
-            </label>
-        </div>
-    </aside>
-
     <script src="script.js"></script>
     <script src="home-liquid.js"></script>
 </body>
-
 </html>

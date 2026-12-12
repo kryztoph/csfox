@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Financial Services Automation | CSFox.com</title>
+    <title>Finance Tools &amp; Market Research | CSFox.com</title>
     <meta name="description"
         content="Financial services automation from Christopher Fox Enterprises, including portfolio tracking, market data pipelines, options analytics, sector rotation, and AI-assisted research tools.">
     <meta name="keywords" content="financial services automation, portfolio tracking, options analytics, market data, trading research, sector rotation, CFTC COT analysis, AI finance tools">
@@ -16,34 +16,76 @@
 </head>
 
 <body>
-    <header>
+    <a class="skip-link" href="#top">Skip to content</a>
+    <header class="site-header">
         <div class="container">
             <nav aria-label="Primary">
                 <a href="index.html#top" class="logo" aria-label="CSFox home">
-                    <img src="assets/logo.png" alt="" class="logo-image" width="330" height="330">
-                    <span class="logo-text"><span class="gradient-text">CSFox</span>.com</span>
+                    <img src="assets/logo.png" alt="" class="logo-image" width="1024" height="535">
+                    <span class="logo-text">CSFox<span>.com</span></span>
                 </a>
                 <ul class="nav-links">
-                    <li><a href="index.html#services">Services</a></li>
-                    <li><a href="index.html#ai-engineering">AI Engineering</a></li>
-                    <li><a href="#daily-updates">Daily Updates</a></li>
-                    <li><a href="#capabilities">Capabilities</a></li>
-                    <li><a href="#systems">Systems</a></li>
-                    <li><a href="index.html#contact" class="btn btn-primary">Get in Touch</a></li>
+                    <li><a href="index.html#market-desk">Market Desk</a></li>
+                    <li><a href="financial-services.html" aria-current="page">Finance Tools</a></li>
+                    <li><a href="ai-automation.html">AI &amp; Automation</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
                 </ul>
+            </nav>
+            <nav class="section-nav" aria-label="On this page">
+                <a href="#daily-updates">Market updates</a>
+                <a href="#overview">Overview</a>
+                <a href="#capabilities">Capabilities</a>
+                <a href="#systems">Projects</a>
             </nav>
         </div>
     </header>
 
-    <main id="top">
+    <main id="top" tabindex="-1">
         <section class="hero finance-hero">
             <div class="container hero-content">
-                <span class="hero-subtitle">Financial Services Automation</span>
-                <h1>Market Intelligence, Portfolio Tools, and <span class="gradient-text">AI Research Workflows</span></h1>
-                <p>CSFox is building a practical suite of financial technology services that turns market data, account snapshots, research feeds, and options chains into focused dashboards and decision-support tools.</p>
+                <h1>Finance tools &amp; <span class="gradient-text">market research</span></h1>
+                <p>Explore published market reports, equity and options screens, and the research projects behind the Market Desk.</p>
                 <div class="button-row hero-actions">
-                    <a href="#daily-updates" class="btn btn-primary">Open Daily Updates</a>
-                    <a href="index.html#contact" class="btn btn-outline">Discuss a Build</a>
+                    <a href="#daily-updates" class="btn btn-primary">Explore market updates</a>
+                    <a href="index.html#contact" class="btn btn-outline">Get in touch</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="daily-updates" class="section-padding daily-updates-section">
+            <div class="container">
+                <div class="updates-header">
+                    <div>
+                        <h2>Market <span class="gradient-text">updates</span></h2>
+                    </div>
+                    <a href="reports/sectors/latest-brief.html" class="btn btn-outline">Open Latest Brief</a>
+                </div>
+
+                <div class="update-grid">
+                    <a href="reports/sectors/sector_rotation_tracker.html" class="update-card">
+                        <i class="fa-solid fa-chart-area card-icon"></i>
+                        <span class="update-label">Interactive Dashboard</span>
+                        <h3>Sector Rotation Tracker</h3>
+                        <p>Review sector leadership, relative strength, momentum scores, and rotation state.</p>
+                    </a>
+                    <a href="reports/sectors/latest-brief.html" class="update-card">
+                        <i class="fa-solid fa-file-lines card-icon"></i>
+                        <span class="update-label">Latest Brief</span>
+                        <h3>Latest sector brief</h3>
+                        <p>Read the latest generated sector brief in browser-friendly HTML with leaders, laggards, scores, and notes.</p>
+                    </a>
+                    <a href="https://kryztoph.github.io/csfox-reports/cotpy/charts/dashboard.html" class="update-card">
+                        <i class="fa-solid fa-file-contract card-icon"></i>
+                        <span class="update-label">COT Dashboard</span>
+                        <h3>Commitments of Traders</h3>
+                        <p>Open the latest generated CFTC positioning dashboard and related market reports.</p>
+                    </a>
+                    <a href="https://kryztoph.github.io/csfox-reports/robinhood/" class="update-card">
+                        <i class="fa-solid fa-bolt card-icon"></i>
+                        <span class="update-label">Hourly HTML reports</span>
+                        <h3>Robinhood Scanners</h3>
+                        <p>Review unusual options activity, momentum breakout, and oversold reversion scans from the live market data workflow.</p>
+                    </a>
                 </div>
             </div>
         </section>
@@ -52,7 +94,6 @@
             <div class="container">
                 <div class="finance-split">
                     <div>
-                        <span class="specialty-badge">Built from working prototypes</span>
                         <h2>Financial Systems <span class="gradient-text">Under Development</span></h2>
                         <p class="finance-lead">The current focus is turning several local finance and market-analysis projects into clear static pages that show the services, workflows, and capabilities available to clients.</p>
                         <p>These tools are designed for read-only analysis, repeatable research, market monitoring, and portfolio visibility. The emphasis is on transparency, auditability, and fast iteration before any production deployment.</p>
@@ -75,46 +116,6 @@
                             <span>Conservative automation boundaries</span>
                         </div>
                     </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="daily-updates" class="section-padding daily-updates-section">
-            <div class="container">
-                <div class="updates-header">
-                    <div>
-                        <span class="specialty-badge">Daily market access</span>
-                        <h2>Market Updates <span class="gradient-text">At a Glance</span></h2>
-                    </div>
-                    <a href="reports/sectors/latest-brief.html" class="btn btn-outline">Open Latest Brief</a>
-                </div>
-                <p class="section-intro updates-intro">Current sector and COT reports are now available directly from the financial services page instead of being buried under project links.</p>
-
-                <div class="update-grid">
-                    <a href="reports/sectors/sector_rotation_tracker.html" class="update-card">
-                        <i class="fa-solid fa-chart-area card-icon"></i>
-                        <span class="update-label">Interactive Dashboard</span>
-                        <h3>Sector Rotation Tracker</h3>
-                        <p>Review sector leadership, relative strength, momentum scores, and rotation state.</p>
-                    </a>
-                    <a href="reports/sectors/latest-brief.html" class="update-card">
-                        <i class="fa-solid fa-file-lines card-icon"></i>
-                        <span class="update-label">Latest Brief</span>
-                        <h3>HTML Snapshot</h3>
-                        <p>Read the latest generated sector brief in browser-friendly HTML with leaders, laggards, scores, and notes.</p>
-                    </a>
-                    <a href="https://kryztoph.github.io/csfox-reports/cotpy/charts/dashboard.html" class="update-card">
-                        <i class="fa-solid fa-file-contract card-icon"></i>
-                        <span class="update-label">COT Dashboard</span>
-                        <h3>Commitments of Traders</h3>
-                        <p>Open the latest generated CFTC positioning dashboard and related market reports.</p>
-                    </a>
-                    <a href="https://kryztoph.github.io/csfox-reports/robinhood/" class="update-card">
-                        <i class="fa-solid fa-bolt card-icon"></i>
-                        <span class="update-label">Hourly HTML reports</span>
-                        <h3>Robinhood Scanners</h3>
-                        <p>Review unusual options activity, momentum breakout, and oversold reversion scans from the live market data workflow.</p>
-                    </a>
                 </div>
             </div>
         </section>
@@ -161,71 +162,77 @@
 
         <section id="systems" class="section-padding portfolio-section">
             <div class="container">
-                <h2>Project Pages <span class="gradient-text">Being Populated</span></h2>
-                <p class="section-intro">The initial static content highlights these working systems and the client-facing capabilities they demonstrate.</p>
+                <h2>Research <span class="gradient-text">projects</span></h2>
+                <p class="section-intro">Browse available outputs and see which projects are still awaiting published reports.</p>
 
                 <div class="portfolio-grid">
                     <div class="portfolio-item">
                         <div class="portfolio-content">
                             <h3>Wealth Manager</h3>
                             <p>Personal finance and portfolio tracking with account, asset, holding, transaction, and market-data foundations.</p>
-                            <a href="financial/wealth-manager.html" class="portfolio-link">View Project Content <span class="fa-solid fa-arrow-right"></span></a>
+                            <p class="project-status">Reports not yet published</p>
+                            <a href="financial/wealth-manager.html" class="portfolio-link">View project <span class="fa-solid fa-arrow-right"></span></a>
                         </div>
                     </div>
                     <div class="portfolio-item">
                         <div class="portfolio-content">
                             <h3>Options Analyzer</h3>
                             <p>Command-line and web tooling for ranking stock options by risk/reward with practical liquidity and IV filters.</p>
-                            <a href="financial/options-analyzer.html" class="portfolio-link">View Project Content <span class="fa-solid fa-arrow-right"></span></a>
+                            <p class="project-status">Reports not yet published</p>
+                            <a href="financial/options-analyzer.html" class="portfolio-link">View project <span class="fa-solid fa-arrow-right"></span></a>
                         </div>
                     </div>
                     <div class="portfolio-item">
                         <div class="portfolio-content">
                             <h3>High IV Scanner</h3>
                             <p>Local web service for finding elevated implied-volatility options across a watchlist for premium-selling research.</p>
-                            <a href="financial/high-iv-scanner.html" class="portfolio-link">View Project Content <span class="fa-solid fa-arrow-right"></span></a>
+                            <p class="project-status">Reports not yet published</p>
+                            <a href="financial/high-iv-scanner.html" class="portfolio-link">View project <span class="fa-solid fa-arrow-right"></span></a>
                         </div>
                     </div>
                     <div class="portfolio-item">
                         <div class="portfolio-content">
                             <h3>Momentum Stock Screener</h3>
                             <p>Streamlit dashboard that screens equities from PostgreSQL using moving averages, RSI, rate of change, and volume.</p>
-                            <a href="financial/momentum-screener.html" class="portfolio-link">View Project Content <span class="fa-solid fa-arrow-right"></span></a>
+                            <p class="project-status">Reports not yet published</p>
+                            <a href="financial/momentum-screener.html" class="portfolio-link">View project <span class="fa-solid fa-arrow-right"></span></a>
                         </div>
                     </div>
                     <div class="portfolio-item">
                         <div class="portfolio-content">
                             <h3>Sector Rotation Tracker</h3>
                             <p>Weekly relative-strength snapshots that score sector momentum and show leadership changes across the market.</p>
-                            <a href="reports/sectors/sector_rotation_tracker.html" class="portfolio-link">View Project Content <span class="fa-solid fa-arrow-right"></span></a>
+                            <a href="reports/sectors/sector_rotation_tracker.html" class="portfolio-link">Open tracker <span class="fa-solid fa-arrow-right"></span></a>
                         </div>
                     </div>
                     <div class="portfolio-item">
                         <div class="portfolio-content">
                             <h3>COT Market Intelligence</h3>
                             <p>CFTC Commitments of Traders ingestion, normalization, signal generation, dashboards, and market reports.</p>
-                            <a href="financial/cot-market-intelligence.html" class="portfolio-link">View Project Content <span class="fa-solid fa-arrow-right"></span></a>
+                            <a href="financial/cot-market-intelligence.html" class="portfolio-link">View published outputs <span class="fa-solid fa-arrow-right"></span></a>
                         </div>
                     </div>
                     <div class="portfolio-item">
                         <div class="portfolio-content">
                             <h3>Market Data Pipeline</h3>
                             <p>NASDAQ end-of-day downloads and PostgreSQL loading utilities for repeatable screening and historical analysis.</p>
-                            <a href="financial/market-data-pipeline.html" class="portfolio-link">View Project Content <span class="fa-solid fa-arrow-right"></span></a>
+                            <p class="project-status">Reports not yet published</p>
+                            <a href="financial/market-data-pipeline.html" class="portfolio-link">View project <span class="fa-solid fa-arrow-right"></span></a>
                         </div>
                     </div>
                     <div class="portfolio-item">
                         <div class="portfolio-content">
                             <h3>Trading Research CLI</h3>
                             <p>Analyst ratings, price targets, recommendations, and AI-assisted summaries for ticker research workflows.</p>
-                            <a href="financial/trading-research.html" class="portfolio-link">View Project Content <span class="fa-solid fa-arrow-right"></span></a>
+                            <p class="project-status">Reports not yet published</p>
+                            <a href="financial/trading-research.html" class="portfolio-link">View project <span class="fa-solid fa-arrow-right"></span></a>
                         </div>
                     </div>
                     <div class="portfolio-item">
                         <div class="portfolio-content">
                             <h3>Read-Only Account Briefs</h3>
                             <p>Conservative automation scaffold for account snapshots, market context, and Markdown briefs without order mutation.</p>
-                            <a href="financial/account-briefs.html" class="portfolio-link">View Project Content <span class="fa-solid fa-arrow-right"></span></a>
+                            <a href="financial/account-briefs.html" class="portfolio-link">View published outputs <span class="fa-solid fa-arrow-right"></span></a>
                         </div>
                     </div>
                 </div>
@@ -241,18 +248,18 @@
         </section>
     </main>
 
-    <footer>
-        <div class="container">
-            <p>Copyright &copy; 2026 csfox.com. All rights reserved.</p>
-            <div class="footer-links">
-                <a href="index.html#top">Home</a>
-                <a href="index.html#portfolio">Portfolio</a>
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 csfox.com. All rights reserved.</p>
+            <nav class="footer-links" aria-label="Footer">
+                <a href="index.html#market-desk">Market Desk</a>
+                <a href="financial-services.html">Finance Tools</a>
+                <a href="ai-automation.html">AI &amp; Automation</a>
                 <a href="index.html#contact">Contact</a>
-            </div>
+            </nav>
         </div>
     </footer>
 
-    <script src="script.js"></script>
 </body>
 
 </html>
