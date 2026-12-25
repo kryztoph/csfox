@@ -1,6 +1,6 @@
 # Sector Rotation Brief
 
-Created: 20261224T223018Z
+Created: 20261225T223010Z
 As of: 2026-12-24
 Provider: yfinance
 
@@ -27,21 +27,21 @@ Provider: yfinance
 
 ## S&P 500 sector weights
 
-Allocation as of: 2026-12-23
+Allocation as of: 2026-12-24
 Source: https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-sp-500-etf-trust-spy
 
 | Sector | Index weight |
 | --- | ---: |
-| Communication Services | 9.57% |
-| Consumer Discretionary | 9.78% |
-| Consumer Staples | 5.10% |
-| Energy | 3.59% |
-| Financials | 12.27% |
-| Health Care | 10.25% |
-| Industrials | 8.41% |
+| Communication Services | 9.61% |
+| Consumer Discretionary | 9.75% |
+| Consumer Staples | 5.09% |
+| Energy | 3.60% |
+| Financials | 12.30% |
+| Health Care | 10.27% |
+| Industrials | 8.40% |
 | Materials | 1.68% |
-| Real Estate | 1.92% |
-| Technology | 35.30% |
+| Real Estate | 1.93% |
+| Technology | 35.23% |
 | Utilities | 2.14% |
 
 ## Oil, 10-year notes and Bitcoin
@@ -49,8 +49,8 @@ Source: https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-sp-500-et
 | Asset | Symbol | As of | 21 sessions | vs SPY |
 | --- | --- | --- | ---: | ---: |
 | WTI crude oil (continuous futures) | CL=F | 2026-12-24 | -1.36% | -4.35% |
-| 10-year Treasury note (continuous futures price) | ZN=F | 2026-12-24 | -0.88% | -3.86% |
-| Bitcoin (USD spot) | BTC-USD | 2026-12-24 | -17.40% | -20.39% |
+| 10-year Treasury note (continuous futures price) | ZN=F | 2026-12-24 | -0.91% | -3.89% |
+| Bitcoin (USD spot) | BTC-USD | 2026-12-24 | -17.67% | -20.66% |
 
 Assets use common SPY trading dates and are outside the sector ranks. Continuous futures rolls affect returns; ZN=F is a note price, not a yield.
 
