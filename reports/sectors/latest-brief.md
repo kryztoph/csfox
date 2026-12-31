@@ -1,56 +1,56 @@
 # Sector Rotation Brief
 
-Created: 20261230T223012Z
-As of: 2026-12-30
+Created: 20261231T223014Z
+As of: 2026-12-31
 Provider: yfinance
 
 ## Summary
 
-- Leaders: XLRE LEADING, XLV IMPROVING, XLE IMPROVING
-- Laggards: XLK WEAKENING, XLF WEAKENING, XLB LAGGING
+- Leaders: XLV IMPROVING, XLRE IMPROVING, XLE IMPROVING
+- Laggards: XLF LAGGING, XLB LAGGING, XLK WEAKENING
 
 ## Rankings
 
 | Rank | Sector | Symbol | Signal | Score | Rel 5d | Rel 21d | Rel 63d | Trend |
 | ---: | --- | --- | --- | ---: | ---: | ---: | ---: | --- |
-| 1 | Real Estate | XLRE | LEADING | 46.00 | -0.01% | 1.82% | 12.59% | constructive |
-| 2 | Health Care | XLV | IMPROVING | 20.00 | 1.08% | -0.97% | 11.62% | mixed |
-| 3 | Energy | XLE | IMPROVING | 12.00 | 1.86% | 1.17% | 6.23% | mixed |
-| 4 | Communication Services | XLC | IMPROVING | 10.00 | -1.61% | 5.25% | 7.51% | constructive |
-| 5 | Utilities | XLU | IMPROVING | 4.00 | -0.33% | -0.83% | 13.36% | weak |
-| 6 | Industrials | XLI | IMPROVING | 3.00 | 0.75% | 1.01% | 4.87% | bullish |
-| 7 | Consumer Staples | XLP | WEAKENING | -9.00 | 0.03% | -2.96% | 13.63% | weak |
-| 8 | Consumer Discretionary | XLY | WEAKENING | -10.00 | -0.46% | -1.72% | 12.45% | constructive |
-| 9 | Technology | XLK | WEAKENING | -15.00 | 0.18% | 2.55% | -11.25% | weak |
-| 10 | Financials | XLF | WEAKENING | -19.00 | 0.20% | -2.08% | 8.13% | mixed |
-| 11 | Materials | XLB | LAGGING | -42.00 | 0.37% | -4.78% | 5.21% | mixed |
+| 1 | Health Care | XLV | IMPROVING | 52.00 | 1.45% | 1.49% | 13.41% | weak |
+| 2 | Real Estate | XLRE | IMPROVING | 49.00 | -0.60% | 2.44% | 12.74% | mixed |
+| 3 | Energy | XLE | IMPROVING | 22.00 | 3.45% | 1.56% | 5.38% | mixed |
+| 4 | Communication Services | XLC | LEADING | 21.00 | -0.81% | 4.85% | 8.93% | constructive |
+| 5 | Consumer Staples | XLP | IMPROVING | 19.00 | 0.95% | -0.80% | 14.71% | weak |
+| 6 | Utilities | XLU | IMPROVING | 1.00 | -0.18% | -0.78% | 12.72% | weak |
+| 7 | Consumer Discretionary | XLY | WEAKENING | -17.00 | 0.18% | -1.66% | 12.68% | mixed |
+| 8 | Industrials | XLI | LAGGING | -28.00 | -0.38% | -0.61% | 3.38% | mixed |
+| 9 | Financials | XLF | LAGGING | -30.00 | 0.39% | -1.30% | 8.01% | weak |
+| 10 | Materials | XLB | LAGGING | -43.00 | 0.71% | -3.26% | 6.09% | weak |
+| 11 | Technology | XLK | WEAKENING | -46.00 | -0.79% | 0.58% | -12.29% | weak |
 
 ## S&P 500 sector weights
 
-Allocation as of: 2026-12-29
+Allocation as of: 2026-12-30
 Source: https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-sp-500-etf-trust-spy
 
 | Sector | Index weight |
 | --- | ---: |
-| Communication Services | 9.46% |
-| Consumer Discretionary | 9.75% |
-| Consumer Staples | 5.13% |
-| Energy | 3.68% |
-| Financials | 12.34% |
-| Health Care | 10.34% |
-| Industrials | 8.41% |
-| Materials | 1.69% |
-| Real Estate | 1.93% |
-| Technology | 35.13% |
-| Utilities | 2.14% |
+| Communication Services | 9.40% |
+| Consumer Discretionary | 9.78% |
+| Consumer Staples | 5.12% |
+| Energy | 3.69% |
+| Financials | 12.33% |
+| Health Care | 10.37% |
+| Industrials | 8.43% |
+| Materials | 1.68% |
+| Real Estate | 1.92% |
+| Technology | 35.16% |
+| Utilities | 2.13% |
 
 ## Oil, 10-year notes and Bitcoin
 
 | Asset | Symbol | As of | 21 sessions | vs SPY |
 | --- | --- | --- | ---: | ---: |
-| WTI crude oil (continuous futures) | CL=F | 2026-12-30 | -6.03% | -5.58% |
-| 10-year Treasury note (continuous futures price) | ZN=F | 2026-12-30 | -0.88% | -0.43% |
-| Bitcoin (USD spot) | BTC-USD | 2026-12-30 | -16.85% | -16.40% |
+| WTI crude oil (continuous futures) | CL=F | 2026-12-31 | -6.68% | -4.56% |
+| 10-year Treasury note (continuous futures price) | ZN=F | 2026-12-31 | -0.97% | 1.14% |
+| Bitcoin (USD spot) | BTC-USD | 2026-12-31 | -16.94% | -14.83% |
 
 Assets use common SPY trading dates and are outside the sector ranks. Continuous futures rolls affect returns; ZN=F is a note price, not a yield.
 
